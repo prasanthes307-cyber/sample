@@ -1,0 +1,629 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PRASANTH MOBILES</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#080d1b;
+color:white;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 7%;
+background:#111a30;
+position:sticky;
+top:0;
+z-index:10;
+flex-wrap:wrap;
+gap:15px;
+}
+
+.logo{
+font-size:25px;
+font-weight:800;
+color:#00e5ff;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:10px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00e5ff;
+}
+
+.cart{
+color:#00e5ff;
+font-weight:bold;
+}
+
+.hero{
+min-height:550px;
+display:flex;
+align-items:center;
+justify-content:space-around;
+padding:60px 8%;
+background:linear-gradient(120deg,#101d38,#080d1b);
+flex-wrap:wrap;
+gap:30px;
+}
+
+.hero-content{
+max-width:550px;
+}
+
+.hero h1{
+font-size:55px;
+margin:20px 0;
+}
+
+.hero h1 span{
+color:#00e5ff;
+}
+
+.hero p{
+color:#b8c4d9;
+line-height:1.8;
+margin-bottom:25px;
+}
+
+.hero img{
+width:300px;
+border-radius:20px;
+animation:float 3s infinite ease-in-out;
+}
+
+@keyframes float{
+50%{transform:translateY(-15px)}
+}
+
+.btn{
+background:#00e5ff;
+color:#07101e;
+padding:12px 25px;
+border:0;
+border-radius:8px;
+font-weight:bold;
+cursor:pointer;
+text-decoration:none;
+display:inline-block;
+transition:.3s;
+}
+
+.btn:hover{
+background:white;
+transform:translateY(-4px);
+}
+
+section{
+padding:65px 8%;
+text-align:center;
+}
+
+.title{
+font-size:35px;
+margin-bottom:15px;
+}
+
+.title span{
+color:#00e5ff;
+}
+
+.subtitle{
+color:#aab8d0;
+margin-bottom:30px;
+}
+
+.brands{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+gap:20px;
+}
+
+.brand{
+background:#16223b;
+padding:30px 10px;
+border-radius:12px;
+font-size:20px;
+font-weight:bold;
+border:1px solid #283d5c;
+transition:.3s;
+}
+
+.brand:hover{
+color:#00e5ff;
+border-color:#00e5ff;
+transform:translateY(-8px);
+}
+
+.search{
+display:flex;
+justify-content:center;
+gap:15px;
+margin:30px auto;
+max-width:700px;
+}
+
+.search input,
+.search select{
+padding:14px;
+border-radius:8px;
+border:1px solid #34435e;
+background:#16223b;
+color:white;
+}
+
+.search input{
+flex:1;
+min-width:0;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.card{
+background:#16223b;
+padding:18px;
+border-radius:15px;
+border:1px solid #273c5c;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-color:#00e5ff;
+box-shadow:0 10px 25px #00e5ff22;
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:contain;
+background:white;
+border-radius:10px;
+}
+
+.card h3{
+margin:15px 0 5px;
+}
+
+.card p{
+color:#00e5ff;
+font-size:20px;
+margin:12px;
+font-weight:bold;
+}
+
+.card button{
+width:100%;
+}
+
+.offers{
+background:linear-gradient(120deg,#123c63,#14213c);
+margin:20px 8%;
+border-radius:20px;
+padding:45px;
+}
+
+.offers h2{
+font-size:35px;
+margin:15px;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+gap:20px;
+}
+
+.feature{
+background:#16223b;
+padding:25px;
+border-radius:12px;
+border:1px solid #273c5c;
+}
+
+.feature h3{
+color:#00e5ff;
+margin-bottom:12px;
+}
+
+.cart-box{
+max-width:700px;
+margin:auto;
+}
+
+.cart-item{
+display:flex;
+justify-content:space-between;
+gap:10px;
+align-items:center;
+background:#16223b;
+padding:15px;
+margin:10px 0;
+border-radius:10px;
+}
+
+.cart-item button{
+padding:7px;
+}
+
+.contact-box{
+max-width:550px;
+margin:auto;
+padding:30px;
+background:#16223b;
+border-radius:15px;
+line-height:2.5;
+}
+
+footer{
+text-align:center;
+background:#050812;
+padding:35px;
+color:#aab8d0;
+line-height:2;
+}
+
+footer span{
+color:#00e5ff;
+}
+
+@media(max-width:700px){
+header{
+justify-content:center;
+}
+nav{
+text-align:center;
+}
+.hero{
+text-align:center;
+}
+.hero h1{
+font-size:38px;
+}
+.hero img{
+width:220px;
+}
+.search{
+flex-direction:column;
+}
+.offers h2{
+font-size:25px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">PRASANTH MOBILES</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#brands">Brands</a>
+<a href="#products">Mobiles</a>
+<a href="#offers">Offers</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="cart">
+🛒 Cart: <span id="count">0</span>
+</div>
+</header>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+<p>WELCOME TO PRASANTH MOBILES</p>
+
+<h1>
+Experience The<br>
+<span>Future Of Mobile</span>
+</h1>
+
+<p>
+Discover the latest smartphones from top brands.
+Explore premium technology, amazing features
+and exciting mobile collections.
+</p>
+
+<a href="#products" class="btn">Explore Mobiles →</a>
+</div>
+
+<img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=600" alt="Smartphone">
+
+</section>
+
+<!-- BRANDS -->
+
+<section id="brands">
+
+<h2 class="title">Popular <span>Brands</span></h2>
+<p class="subtitle">Explore your favourite mobile brands</p>
+
+<div class="brands">
+<div class="brand">APPLE</div>
+<div class="brand">SAMSUNG</div>
+<div class="brand">VIVO</div>
+<div class="brand">OPPO</div>
+<div class="brand">REDMI</div>
+<div class="brand">ONEPLUS</div>
+</div>
+
+</section>
+
+<!-- PRODUCTS -->
+
+<section id="products">
+
+<h2 class="title">Latest <span>Smartphones</span></h2>
+<p class="subtitle">Choose your perfect smartphone</p>
+
+<div class="search">
+
+<input type="text" id="search" placeholder="Search mobile...">
+
+<select id="filter">
+<option value="All">All Brands</option>
+<option>Apple</option>
+<option>Samsung</option>
+<option>Vivo</option>
+<option>Oppo</option>
+<option>Redmi</option>
+<option>OnePlus</option>
+</select>
+
+</div>
+
+<div class="products" id="product-list"></div>
+
+</section>
+
+<!-- SHOPPING CART -->
+
+<section id="shopping">
+
+<h2 class="title">Shopping <span>Cart</span></h2>
+
+<div class="cart-box" id="cart-items"></div>
+
+<h2 id="total">Total: ₹0</h2>
+
+</section>
+
+<!-- OFFERS -->
+
+<section class="offers" id="offers">
+
+<h2>Special Mobile Offers!</h2>
+
+<p>Discover exciting deals on your favourite smartphones.</p>
+
+<br>
+
+<a href="#products" class="btn">Shop Now</a>
+
+</section>
+
+<!-- FEATURES -->
+
+<section>
+
+<h2 class="title">Why Choose <span>Us?</span></h2>
+
+<p class="subtitle">Your trusted mobile showroom</p>
+
+<div class="features">
+
+<div class="feature">
+<h3>✓ Genuine Products</h3>
+<p>Original smartphones.</p>
+</div>
+
+<div class="feature">
+<h3>₹ Best Prices</h3>
+<p>Affordable pricing.</p>
+</div>
+
+<div class="feature">
+<h3>★ Support</h3>
+<p>Customer assistance.</p>
+</div>
+
+<div class="feature">
+<h3>🛡 Warranty</h3>
+<p>Manufacturer warranty.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2 class="title">Contact <span>Us</span></h2>
+
+<p class="subtitle">Visit our showroom today!</p>
+
+<div class="contact-box">
+
+<h2>PRASANTH MOBILES</h2>
+
+<p>📍 Your Showroom Address</p>
+<p>📞 +91 XXXXX XXXXX</p>
+<p>✉️ prasanthmobiles@example.com</p>
+<p>🕒 9 AM - 9 PM</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>PRASANTH <span>MOBILES</span></h2>
+
+<p>Premium Mobile Showroom</p>
+
+<p>© 2026 All Rights Reserved</p>
+
+</footer>
+
+<script>
+
+const mobiles=[
+
+{name:"iPhone 16 Pro",brand:"Apple",price:119900,image:"https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=400"},
+
+{name:"iPhone 15",brand:"Apple",price:69900,image:"https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400"},
+
+{name:"Samsung S25",brand:"Samsung",price:80999,image:"https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=400"},
+
+{name:"Samsung A55",brand:"Samsung",price:26999,image:"https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=400"},
+
+{name:"Vivo V40",brand:"Vivo",price:34999,image:"https://images.unsplash.com/photo-1580910051074-3eb694886505?w=400"},
+
+{name:"Vivo T3",brand:"Vivo",price:19999,image:"https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=400"},
+
+{name:"Oppo Reno 13",brand:"Oppo",price:37999,image:"https://images.unsplash.com/photo-1605236453806-6ff36851218e?w=400"},
+
+{name:"Oppo A3",brand:"Oppo",price:16999,image:"https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=400"},
+
+{name:"Redmi Note 14",brand:"Redmi",price:18999,image:"https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400"},
+
+{name:"Redmi 13",brand:"Redmi",price:12999,image:"https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=400"},
+
+{name:"OnePlus 13",brand:"OnePlus",price:69999,image:"https://images.unsplash.com/photo-1605236453806-6ff36851218e?w=400"},
+
+{name:"OnePlus Nord 4",brand:"OnePlus",price:29999,image:"https://images.unsplash.com/photo-1580910051074-3eb694886505?w=400"}
+
+];
+
+let cart=[];
+
+function display(){
+
+let search=document.getElementById("search").value.toLowerCase();
+
+let brand=document.getElementById("filter").value;
+
+let list=mobiles.filter(m=>
+m.name.toLowerCase().includes(search) &&
+(brand==="All" || m.brand===brand)
+);
+
+let html="";
+
+list.forEach((m,i)=>{
+
+html+=`
+<div class="card">
+
+<img src="${m.image}" alt="${m.name}">
+
+<h3>${m.name}</h3>
+
+<small>${m.brand}</small>
+
+<p>₹${m.price.toLocaleString("en-IN")}</p>
+
+<button class="btn" onclick="addCart(${mobiles.indexOf(m)})">
+Add To Cart
+</button>
+
+</div>`;
+
+});
+
+document.getElementById("product-list").innerHTML=
+html || "<h3>No Products Found</h3>";
+
+}
+
+function addCart(index){
+
+cart.push(mobiles[index]);
+
+updateCart();
+
+}
+
+function updateCart(){
+
+document.getElementById("count").innerText=cart.length;
+
+let html="";
+let total=0;
+
+cart.forEach((item,i)=>{
+
+total+=item.price;
+
+html+=`
+<div class="cart-item">
+
+<span>${item.name} - ₹${item.price.toLocaleString("en-IN")}</span>
+
+<button class="btn" onclick="removeCart(${i})">Remove</button>
+
+</div>`;
+
+});
+
+document.getElementById("cart-items").innerHTML=
+html || "<p>Your cart is empty.</p>";
+
+document.getElementById("total").innerText=
+"Total: ₹"+total.toLocaleString("en-IN");
+
+}
+
+function removeCart(index){
+
+cart.splice(index,1);
+
+updateCart();
+
+}
+
+document.getElementById("search")
+.addEventListener("input",display);
+
+document.getElementById("filter")
+.addEventListener("change",display);
+
+display();
+updateCart();
+
+</script>
+
+</body>
+</html>
